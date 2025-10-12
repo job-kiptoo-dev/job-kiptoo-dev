@@ -5,7 +5,6 @@
 
 <div align="center" style="font-family: 'Orbitron', sans-serif;">
   <h1>👾 Hey, I'm Job! 🚀</h1>
-  <p style="font-family: 'Roboto Mono', monospace; font-size: 16px; color: #FF79C6;"><i>"Code is poetry, and I'm writing epics!"</i></p>
   
   <!-- Header Links with Hover Animation -->
   <a href="https://portfolio-phi-wine-88.vercel.app/" style="text-decoration: none;">
@@ -18,12 +17,6 @@
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=FFFFFF&labelColor=282A36" style="transition: transform 0.3s; margin: 5px;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
   </a>
 </div>
-
-<!-- Hero Animation -->
-<div align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Coding Animation" width="500" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
-</div>
-
 <!-- Short Bio -->
 <h3 align="center" style="font-family: 'Orbitron', sans-serif; color: #50FA7B;">Welcome to My Code Cosmos! 🌌</h3>
 <p align="center" style="font-family: 'Roboto Mono', monospace; font-size: 14px; color: #F8F8F2;">
