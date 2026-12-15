@@ -1,7 +1,4 @@
 # Hi, I'm Job! 👋 
-<p align="center">
-  <img src="./assets/coffee-laptop.gif" width="350" alt="Coffee and laptop animation">
-</p>
 
 *Software Development Graduate at Moringa School .*
 
@@ -18,7 +15,6 @@ const about = {
   environment: ["Linux", "Neovim", "Git"]
 }
 ```
-
 ### What I'm interested in
 
 - Designing and building scalable backend systems.
@@ -26,6 +22,5 @@ const about = {
 - Building useful developer tools and automation.
 - Exploring infrastructure and deployment architectures.
 - Turning ideas into products people can actually use.
-
 
 *Building things, understanding how they work, and making them better.*
