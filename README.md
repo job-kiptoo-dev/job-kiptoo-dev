@@ -29,7 +29,6 @@ const about = {
     "Developer Tooling",
     "Infrastructure"
   ],
-
   environment: ["Linux", "Neovim", "Git"]
 };
 ```
@@ -41,15 +40,6 @@ const about = {
 - Building useful developer tools and automation.
 - Exploring infrastructure and deployment architectures.
 - Turning ideas into products people can actually use.
-
-### Selected Projects
-
-| Project | Description |
-|---|---|
-| [LoanLens](https://github.com/job-kiptoo-dev/LoanLensGet) | Loan comparison platform for the Kenyan market. |
-| Haven Ways | ISP management, network automation and payment infrastructure. |
-| M-Pesa Integration | Payment integration using Safaricom Daraja APIs. |
-| Medi Track | Healthcare management application. |
 
 ### Find me around the internet
 
