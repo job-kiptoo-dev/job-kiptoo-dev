@@ -11,7 +11,7 @@ const about = {
   databases: [PostgreSQL, MySQL, MongoDB, SQLite],
   infrastructure: [Docker, Linux, Nginx, CI/CD],
   architecture: ["system design", "REST APIs", "distributed systems"],
-  interests: ["backend engineering", "systems development", "developer tooling"]
+  interests: ["backend engineering", "systems development", "developer tooling"],
   environment: ["Linux", "Neovim", "Git"]
 }
 };
