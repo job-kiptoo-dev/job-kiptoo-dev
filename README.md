@@ -15,10 +15,5 @@ const about = {
   environment: ["Linux", "Neovim", "Git"]
 }
 ```
-<p align="center">
-  <img src="https://cdn.simpleicons.org/archlinux/1793D1" width="28" />
-  <br>
-  <b>I use Arch btw.</b>
-</p>
-
+### I use Arch btw <img src="https://cdn.simpleicons.org/archlinux/1793D1" width="22" height="22" /> 
 *Building things, understanding how they work, and making them better.*
