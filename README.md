@@ -1,4 +1,5 @@
-# Hi, I'm Job! 👋 <p align="center">
+# Hi, I'm Job! 👋 
+<p align="center">
   <img src="./assets/coffee-laptop.gif" width="350" alt="Coffee and laptop animation">
 </p>
 
