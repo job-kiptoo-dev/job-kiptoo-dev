@@ -14,7 +14,6 @@ const about = {
   interests: ["backend engineering", "systems development", "developer tooling"],
   environment: ["Linux", "Neovim", "Git"]
 }
-};
 ```
 
 ### What I'm interested in
