@@ -15,12 +15,10 @@ const about = {
   environment: ["Linux", "Neovim", "Git"]
 }
 ```
-### What I'm interested in
-
-- Designing and building scalable backend systems.
-- Understanding how distributed systems work.
-- Building useful developer tools and automation.
-- Exploring infrastructure and deployment architectures.
-- Turning ideas into products people can actually use.
+<p align="center">
+  <img src="https://cdn.simpleicons.org/archlinux/1793D1" width="28" />
+  <br>
+  <b>I use Arch btw.</b>
+</p>
 
 *Building things, understanding how they work, and making them better.*
